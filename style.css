@@ -1,0 +1,182 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+/* =========================
+   APP CONTAINER
+========================= */
+
+.app {
+    width: 95%;
+    max-width: 900px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.app-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.app-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.3rem;
+}
+
+.app-header p {
+    opacity: 0.85;
+    font-size: 1rem;
+}
+
+/* =========================
+   GRID LAYOUT
+========================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* =========================
+   CLOCK
+========================= */
+
+.clock-card {
+    text-align: center;
+}
+
+.time {
+    font-size: 3rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.date {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* =========================
+   ALARM
+========================= */
+
+.alarm-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.alarm-time {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* =========================
+   TIMER
+========================= */
+
+.timer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.timer-time {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.timer-container input {
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+.timer-buttons {
+    display: flex;
+    gap: 0.8rem;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    padding: 0.6rem 1.3rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.primary {
+    background: #00e0ff;
+    color: #000;
+}
+
+.danger {
+    background: #ff4b5c;
+    color: #fff;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+    .time {
+        font-size: 2.3rem;
+    }
+
+    .timer-time {
+        font-size: 1.7rem;
+    }
+}
